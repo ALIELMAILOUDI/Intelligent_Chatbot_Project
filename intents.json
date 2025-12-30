@@ -19,7 +19,7 @@
 			"tag": "resource",
 			"patterns": ["Where can I learn to code?", "Best way to learn to code", "How can I learn programming", "Good programming resources",
 								   "Can you recommend good coding resources?"],
-			"responses": ["Check out the NeuralNine YouTube channel and The Python Bible series (7 in 1)."]
+			"responses": ["Check out My Github ALIELMAILOUDI"]
 		},
 		{
 			"tag": "stocks",
